@@ -6,41 +6,109 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>第一卷：论对造物主上帝的认识｜重回加尔文</title>
 <style>
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
 body {
   margin: 0;
   background: #f5f1e8;
   color: #292d35;
-  font-family: "Noto Serif SC", "Songti SC", serif;
+  font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
   line-height: 2;
 }
 header {
   background: #172d4d;
   color: #fff;
   text-align: center;
-  padding: 38px 18px;
+  padding: 42px 18px;
 }
-header h1 { margin: 0; font-size: 28px; }
-header p { color: #e5dfd1; }
-main {
-  max-width: 850px;
-  margin: 35px auto;
-  padding: 30px 24px;
-  background: #fffdf8;
+header h1 {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: 3px;
 }
-a { color: #31577d; }
+header p {
+  color: #e5dfd1;
+  margin: 8px 0;
+}
+header h2 {
+  font-size: 22px;
+  font-weight: normal;
+  margin: 22px 0 0;
+}
+.container {
+  max-width: 1150px;
+  margin: 32px auto;
+  padding: 0 18px;
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 25px;
+  align-items: start;
+}
 .toc {
+  background: #fffdf8;
+  border: 1px solid #e5ded2;
+  padding: 22px;
+  border-radius: 6px;
+  position: sticky;
+  top: 20px;
+}
+.toc h2 {
+  color: #172d4d;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+.toc p {
+  font-size: 14px;
+  color: #777;
+}
+.toc ol {
+  padding-left: 22px;
+  margin: 12px 0;
+}
+.toc li {
+  margin: 7px 0;
+  font-size: 14px;
+}
+.toc a {
+  color: #31577d;
+  text-decoration: none;
+}
+.toc a:hover {
+  color: #9a6b35;
+  text-decoration: underline;
+}
+main {
+  background: #fffdf8;
+  border: 1px solid #e5ded2;
+  padding: 30px 34px;
+  border-radius: 6px;
+  min-width: 0;
+}
+.book-info {
   background: #f2eee5;
-  padding: 20px;
-  margin-bottom: 35px;
+  padding: 18px 22px;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+.book-info p {
+  margin: 3px 0;
+  text-indent: 0;
 }
 .chapter {
   border-top: 1px solid #ddd5c8;
-  padding-top: 25px;
+  padding-top: 28px;
   margin-top: 35px;
+  scroll-margin-top: 20px;
 }
 .chapter h2 {
   color: #172d4d;
-  font-size: 24px;
+  font-size: 23px;
+  line-height: 1.65;
+  margin: 0 0 22px;
 }
 .chapter p {
   margin: 0 0 18px;
@@ -48,16 +116,50 @@ a { color: #31577d; }
 }
 .section {
   font-weight: bold;
-  text-indent: 0 !important;
   margin-top: 25px !important;
+  text-indent: 0 !important;
+}
+.back {
+  display: inline-block;
+  margin-top: 12px;
+  color: #31577d;
+  text-decoration: none;
+  font-size: 14px;
+}
+.placeholder {
+  color: #888;
+  background: #f5f1e8;
+  padding: 14px;
+  font-size: 14px;
 }
 footer {
   text-align: center;
   padding: 25px;
   color: #777;
+  font-size: 14px;
+}
+@media (max-width: 800px) {
+  .container {
+    display: block;
+    margin-top: 18px;
+  }
+  .toc {
+    position: static;
+    margin-bottom: 20px;
+  }
+  main {
+    padding: 24px 20px;
+  }
+  header h1 {
+    font-size: 25px;
+  }
+  .chapter h2 {
+    font-size: 21px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -67,15 +169,44 @@ footer {
   <p>第一卷：论对造物主上帝的认识</p>
 </header>
 
-<main>
-<p><a href="institutes.html">← 返回《基督教要义》总目录</a></p>
+<div class="container">
 
-<div class="toc">
-<h2>第一卷目录</h2>
-<ol>
-<li><a href="#chapter1">认识上帝与认识我们自己之间的联系</a></li>
-</ol>
-<p>其余章节将在整理完成后陆续加入。</p>
+<nav class="toc" id="contents">
+  <h2>第一卷目录</h2>
+  <p>论对造物主上帝的认识</p>
+  <ol>
+    <li><a href="#chapter1">认识上帝与认识我们自己之间的联系</a></li>
+    <li><a href="#chapter2">什么是认识上帝——这种认识的倾向</a></li>
+    <li><a href="#chapter3">人天生具有对上帝的认识</a></li>
+    <li><a href="#chapter4">这种知识被泯灭或败坏</a></li>
+    <li><a href="#chapter5">上帝的知识在世界中的显明</a></li>
+    <li><a href="#chapter6">圣经对认识上帝的指引</a></li>
+    <li><a href="#chapter7">圣灵对圣经权威的见证</a></li>
+    <li><a href="#chapter8">确立圣经信仰的理性证明</a></li>
+    <li><a href="#chapter9">狂热主义与即时启示</a></li>
+    <li><a href="#chapter10">圣经对偶像崇拜的否定</a></li>
+    <li><a href="#chapter11">将可见的形体赋予神是非法的</a></li>
+    <li><a href="#chapter12">上帝与偶像的区别</a></li>
+    <li><a href="#chapter13">论上帝本质中的三个位格</a></li>
+    <li><a href="#chapter14">真神与虚构之神的区别</a></li>
+    <li><a href="#chapter15">人的受造状态与自由意志</a></li>
+    <li><a href="#chapter16">上帝以天道治理世界</a></li>
+    <li><a href="#chapter17">正确运用天道的教义</a></li>
+    <li><a href="#chapter18">上帝使用不虔诚者执行审判</a></li>
+  </ol>
+  <a class="back" href="institutes.html">← 返回全书目录</a>
+</nav>
+
+<main>
+
+<h2>第一卷：论对造物主上帝的认识</h2>
+
+<div class="book-info">
+  <p>书名：《基督教要义（蒙恩版）》</p>
+  <p>作者：约翰·加尔文</p>
+  <p>译者：裴志国、裴志学</p>
+  <p>审校：裴蒙恩（长老）</p>
+  <p>本卷共十八章，供读者免费阅读。</p>
 </div>
 
 <section class="chapter" id="chapter1">
@@ -163,11 +294,116 @@ footer {
 
 <p>虽然认识上帝和认识我们自己密切相关，但正确的教导顺序要求我们首先讨论前者，然后再讨论后者。</p>
 
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
 </section>
+
+<section class="chapter" id="chapter2">
+<h2>第二章　什么是认识上帝——这种认识的倾向。</h2>
+<p class="placeholder">第二章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter3">
+<h2>第三章　人天生具有对上帝的认识。</h2>
+<p class="placeholder">第三章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter4">
+<h2>第四章　部分由于无知，部分由于邪恶，这种知识被泯灭或败坏。</h2>
+<p class="placeholder">第四章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter5">
+<h2>第五章　上帝的知识在世界的形成和持续治理中的显著地位。</h2>
+<p class="placeholder">第五章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter6">
+<h2>第六章　认识造物主上帝所必需的圣经指引和教诲。</h2>
+<p class="placeholder">第六章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter7">
+<h2>第七章　为了完全确立圣经的权威，圣灵的见证是确认圣经所必需的。</h2>
+<p class="placeholder">第七章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter8">
+<h2>第八章　确立圣经信仰的理性证明。</h2>
+<p class="placeholder">第八章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter9">
+<h2>第九章　狂热主义摒弃圣经，以寻求即时启示为借口，颠覆了一切敬虔的原则。</h2>
+<p class="placeholder">第九章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter10">
+<h2>第十章　圣经中对所有偶像崇拜的否定，因为圣经将真神与异教徒所有虚构的神相对立。</h2>
+<p class="placeholder">第十章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter11">
+<h2>第十一章　将可见的形体赋予神是非法的；所有偶像崇拜都是对真神的背弃。</h2>
+<p class="placeholder">第十一章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter12">
+<h2>第十二章　上帝与偶像的区别。</h2>
+<p class="placeholder">第十二章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter13">
+<h2>第十三章　论上帝本质中的三个位格。</h2>
+<p class="placeholder">第十三章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter14">
+<h2>第十四章　真神在圣经中通过创造世界与所有虚构的神明确区分开来。</h2>
+<p class="placeholder">第十四章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter15">
+<h2>第十五章　人被创造时的状态、灵魂的能力、神的形象、自由意志以及本性中最原始的纯洁。</h2>
+<p class="placeholder">第十五章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter16">
+<h2>第十六章　上帝用他的力量养护和维持世界，并用天道管理世界的每一部分。</h2>
+<p class="placeholder">第十六章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter17">
+<h2>第十七章　正确运用天道这一教义，使其对我们有益处。</h2>
+<p class="placeholder">第十七章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
+<section class="chapter" id="chapter18">
+<h2>第十八章　上帝以不虔诚者为工具，使他们的思想倾向于执行神的审判，但丝毫不影响神的完美纯洁。</h2>
+<p class="placeholder">第十八章正文将在此处加入，保留原文。</p>
+<a class="back" href="#contents">↑ 返回第一卷目录</a>
+</section>
+
 </main>
+</div>
 
 <footer>
-<p>重回加尔文｜加尔文著作中文资料库</p>
+重回加尔文｜加尔文著作中文资料库
 </footer>
 
 </body>
