@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>基督教要义（蒙恩版）</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Noto Serif SC", "Songti SC", serif;
+  background: #f7f5ef;
+  color: #292d35;
+  line-height: 1.9;
+}
+header {
+  background: #172b45;
+  color: white;
+  padding: 48px 20px 38px;
+  text-align: center;
+}
+header h1 {
+  font-size: 34px;
+  margin: 0 0 10px;
+  letter-spacing: 3px;
+}
+header p {
+  color: #d7dfeb;
+  margin: 0;
+  font-size: 16px;
+}
+nav {
+  background: #243c59;
+  text-align: center;
+  padding: 12px 8px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 13px;
+  font-size: 15px;
+}
+nav a:hover { color: #e6c98b; }
+main {
+  max-width: 1000px;
+  margin: 38px auto;
+  padding: 0 22px;
+}
+.welcome {
+  background: white;
+  padding: 32px;
+  border-left: 4px solid #b69a62;
+  margin-bottom: 32px;
+}
+h2 {
+  color: #233d5b;
+  font-size: 23px;
+  border-bottom: 1px solid #ddd6c9;
+  padding-bottom: 10px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+.card {
+  display: block;
+  background: white;
+  padding: 22px;
+  border: 1px solid #e8e3d9;
+  text-decoration: none;
+  color: #292d35;
+  transition: 0.2s;
+}
+.card:hover {
+  border-color: #b69a62;
+  transform: translateY(-3px);
+}
+.card h3 {
+  color: #294765;
+  margin-top: 0;
+}
+.card p {
+  color: #666;
+  font-size: 14px;
+}
+.search {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc5b8;
+  font-size: 16px;
+  margin: 10px 0 25px;
+}
+footer {
+  background: #172b45;
+  color: #d7dfeb;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 55px;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>基督教要义（蒙恩版）</h1>
+  <p>认识真理 · 建立信仰 · 归荣耀于上帝</p>
+</header>
+
+<nav>
+  <a href="#home">首页</a>
+  <a href="#bible">圣经注释</a>
+  <a href="#theology">神学教义</a>
+  <a href="#sermons">讲章文章</a>
+  <a href="#about">关于本站</a>
+</nav>
+
+<main>
+  <section class="welcome" id="home">
+    <h2>欢迎来到基督教要义（蒙恩版）</h2>
+    <p>
+      本网站致力于整理和分享基督教信仰、圣经注释、
+      神学教义及讲章文章，盼望借着真理的学习，
+      帮助读者更加认识上帝，在信仰中不断长进。
+    </p>
+    <p>
+      愿一切阅读、学习与分享，都归荣耀于上帝。
+    </p>
+  </section>
+
+  <h2>网站内容</h2>
+
+  <input class="search" id="search"
+    type="text" placeholder="搜索本站内容……">
+
+  <section class="cards" id="cards">
+    <a class="card" href="#bible">
+      <h3>圣经注释</h3>
+      <p>按圣经书卷整理注释资料，帮助读者理解经文。</p>
+    </a>
+
+    <a class="card" href="#theology">
+      <h3>神学教义</h3>
+      <p>系统整理基督教信仰、教义与神学思想。</p>
+    </a>
+
+    <a class="card" href="#sermons">
+      <h3>讲章文章</h3>
+      <p>分享讲道信息、释经文章及信仰反思。</p>
+    </a>
+
+    <a class="card" href="#resources">
+      <h3>信仰资料</h3>
+      <p>整理属灵阅读、神学书籍及相关学习资源。</p>
+    </a>
+  </section>
+
+  <section id="bible">
+    <h2>圣经注释</h2>
+    <p>圣经注释资料将陆续整理发布，敬请关注。</p>
+  </section>
+
+  <section id="theology">
+    <h2>神学教义</h2>
+    <p>基督教基本信仰与神学教义资料将陆续发布。</p>
+  </section>
+
+  <section id="sermons">
+    <h2>讲章文章</h2>
+    <p>讲章、释经及其他文章将陆续整理发布。</p>
+  </section>
+
+  <section id="resources">
+    <h2>信仰资料</h2>
+    <p>相关书籍与学习资源将逐步收录。</p>
+  </section>
+
+  <section id="about">
+    <h2>关于本站</h2>
+    <p>
+      本站名为“基督教要义（蒙恩版）”，
+      旨在整理基督教信仰与神学学习资料，
+      供读者阅读、学习与交流。
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>基督教要义（蒙恩版）</p>
+  <p>愿荣耀归于上帝</p>
+</footer>
+
+<script>
+const search = document.getElementById("search");
+const cards = document.querySelectorAll(".card");
+
+search.addEventListener("input", function() {
+  const keyword = this.value.toLowerCase();
+  cards.forEach(card => {
+    card.style.display = card.innerText.toLowerCase()
+      .includes(keyword) ? "block" : "none";
+  });
+});
+</script>
+
+</body>
+</html>
